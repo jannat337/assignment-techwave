@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechWave</title>
+    <style>
+        .hero-bg {
+            background-image: url('./assets/hero-bg.png'); /* Add the background image path */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .gradient-text {
+            /* Create a class for gradient text to avoid inline styles */
+            background: linear-gradient(to right, #7928CA, #FF0080);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white">
+    <nav class="flex justify-between items-center px-10 py-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-black">
+            Tech<span class="gradient-text">Wave</span>
+        </div>
+        <div class="hidden md:flex space-x-10 text-sm font-medium text-gray-300">
+            <a href="#" class="hover:text-white transition">About</a>
+            <a href="#" class="hover:text-white transition">Episodes</a>
+            <a href="#" class="hover:text-white transition">Host</a>
+        </div>
+        <button class="bg-gradient-to-r from-[#FF884B] to-[#FF577F] px-6 py-2 rounded-full text-sm font-bold shadow-lg hover:scale-105 transition-transform duration-300">
+            Subscribe <span class="ml-1"></span>
+        </button>
+    </nav>
+
+    <section class="relative flex flex-col items-center text-center py-12 md:py-16 hero-hg overflow-hidden hero-bg"> 
+        <div class="relative mb-6">
+            <span class="absolute -top-1 -right-1 bg-[#00FF88] text-xs px-5 py-3 rounded-full text-black font-black z-20 shadow-md">NEW</span>
+            <div class="w-56 h-56 md:w-64 md:h-64 relative flex items-center justify-center">
+                <img src="./assets/hero-circle.png" alt="Circle" class="absolute w-full h-full object-contain">
+                <img src="./assets/microphone.png" alt="Mic" class="relative w-16 md:w-20 z-10">
+            </div>
+        </div>
+
+        <h1 class="text-5xl md:text-7xl font-black mb-4 tracking-tighter">Tech<span class="gradient-text">Wave</span></h1>
+        <p class="text-gray-400 text-sm md:text-base max-w-md mx-auto mb-10 leading-relaxed px-6">
+            Your daily dose of tech insights, productivity hacks, and personal growth.
+        </p>
+
+        <div class="flex flex-col md:flex-row gap-4">
+            <button class="bg-gradient-to-r from-[#FF577F] to-[#FF884B] px-8 py-3 rounded-full flex items-center justify-center font-bold shadow-lg hover:scale-105 transition-transform duration-300">
+                <img src="./assets/spotify.png" class="w-5 h-5 mr-3" alt=""> Listen On Spotify
+            </button>
+            <button class="border border-[#00FF88] text-[#00FF88] px-8 py-3 rounded-full flex items-center justify-center font-bold hover:bg-[#00FF88] hover:text-black transition-colors duration-300">
+                <img src="./assets/message.png" class="w-5 h-5 mr-3" alt=""> Subscribe
+            </button>
+        </div>
+    </section>
+
+</body>
+</html>
+
+    <section class="py-16 bg-[#1A0B2E] text-center border-y border-gray-900">
+        <h2 class="text-2xl md:text-3xl font-black mb-4 uppercase tracking-tight">About The Podcast</h2>
+        <p class="text-gray-400 text-sm md:text-base max-w-2xl mx-auto mb-12 px-6">
+            TechWave is your go-to podcast for staying ahead in the fast-paced world of technology. We break down complex topics into digestible insights.
+        </p>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-y-10 max-w-5xl mx-auto px-10">
+            <div>
+                <h3 class="text-3xl md:text-4xl font-black text-[#00FF88]">150K+</h3>
+                <p class="text-gray-500 text-[10px] font-bold uppercase tracking-widest mt-1">Monthly Listeners</p>
+            </div>
+            <div>
+                <h3 class="text-3xl md:text-4xl font-black text-[#00FF88]">200+</h3>
+                <p class="text-gray-500 text-[10px] font-bold uppercase tracking-widest mt-1">Episodes Published</p>
+            </div>
+            <div>
+                <h3 class="text-3xl md:text-4xl font-black text-[#00FF88]">4.9★</h3>
+                <p class="text-gray-500 text-[10px] font-bold uppercase tracking-widest mt-1">Average Rating</p>
+            </div>
+            <div>
+                <h3 class="text-3xl md:text-4xl font-black text-[#00FF88]">50+</h3>
+                <p class="text-gray-500 text-[10px] font-bold uppercase tracking-widest mt-1">Industry Experts</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 md:px-16 max-w-7xl mx-auto">
+        <h2 class="text-3xl font-black text-center mb-16 tracking-tight">Why Choose TechWave</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="md:row-span-2 bg-[#1F1135] p-10 rounded-[40px] border border-gray-800 flex flex-col shadow-lg">
+                <img src="./assets/headphone.png" class="w-12 mb-8" alt="">
+                <h4 class="text-xl font-bold mb-4">Premium Audio Quality</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">Experience crystal-clear sound with professional-grade recording equipment and expert audio engineering.</p>
+            </div>
+
+            <div class="md:col-span-2 bg-[#1F1135] p-10 rounded-[40px] border border-gray-800 flex items-center gap-8 shadow-lg">
+                <img src="./assets/device.png" class="w-12" alt="">
+                <div>
+                    <h4 class="text-xl font-bold mb-2">Mobile Friendly</h4>
+                    <p class="text-gray-400 text-sm">Listen on the go with seamless mobile experience and offline downloads.</p>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-[#1F1135] p-10 rounded-[40px] border border-gray-800 flex items-center gap-8 shadow-lg">
+                <img src="./assets/location.png" class="w-12" alt="">
+                <div>
+                    <h4 class="text-xl font-bold mb-2">Global Community</h4>
+                    <p class="text-gray-400 text-sm">Connect with tech enthusiasts from over 120 countries worldwide.</p>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-[#1F1135] p-10 rounded-[40px] border border-gray-800 shadow-lg">
+                <img src="./assets/x.png" class="w-10 mb-6" alt="">
+                <h4 class="text-xl font-bold mb-4">Exclusive Interviews</h4>
+                <p class="text-gray-400 text-sm leading-relaxed">Get unprecedented access to industry titans, startup founders, and tech visionaries.</p>
+            </div>
+
+            <div class="bg-[#1F1135] p-10 rounded-[40px] border border-gray-800 shadow-lg">
+                <img src="./assets/resource.png" class="w-10 mb-6" alt="">
+                <h4 class="text-xl font-bold mb-2">Rich Resources</h4>
+                <p class="text-gray-400 text-sm">Access show notes, transcripts, and learning materials.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 md:px-16 max-w-7xl mx-auto">
+        <h2 class="text-3xl font-black text-center mb-12 tracking-tight">Featured Episodes</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-[#1F1135] rounded-[40px] overflow-hidden border border-gray-800 hover:border-purple-500 transition shadow-2xl group">
+                <div class="aspect-video w-full overflow-hidden">
+                    <iframe class="w-full h-full opacity-90 group-hover:opacity-100 transition" src="https://www.youtube.com/embed/YEYiAK9qmRo" title="Programming" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-lg font-bold mb-3 group-hover:text-purple-400 transition">Programming Ki, Keno & Kivabe?</h4>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Basic concepts to change your perspective on coding.</p>
+                    <div class="flex items-center text-[#00FF88] text-xs font-black uppercase tracking-widest">
+                        <img src="./assets/clock.png" class="w-4 h-4 mr-2" alt=""> 5 min
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#1F1135] rounded-[40px] overflow-hidden border border-gray-800 hover:border-purple-500 transition shadow-2xl group">
+                <div class="aspect-video w-full overflow-hidden">
+                    <iframe class="w-full h-full opacity-90 group-hover:opacity-100 transition" src="https://www.youtube.com/embed/dTp0c41XnrQ" title="C Programming" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-lg font-bold mb-3 group-hover:text-purple-400 transition">Learn C in 10 Minutes</h4>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Master the fundamentals of C language quickly.</p>
+                    <div class="flex items-center text-[#00FF88] text-xs font-black uppercase tracking-widest">
+                        <img src="./assets/clock.png" class="w-4 h-4 mr-2" alt=""> 10 min
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#1F1135] rounded-[40px] overflow-hidden border border-gray-800 hover:border-purple-500 transition shadow-2xl group">
+                <div class="aspect-video w-full overflow-hidden">
+                    <iframe class="w-full h-full opacity-90 group-hover:opacity-100 transition" src="https://www.youtube.com/embed/2xtKqu40Rcw" title="Windows Fix" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-lg font-bold mb-3 group-hover:text-purple-400 transition">Fix Activation Error</h4>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">A useful guide for Windows users to fix common errors.</p>
+                    <div class="flex items-center text-[#00FF88] text-xs font-black uppercase tracking-widest">
+                        <img src="./assets/clock.png" class="w-4 h-4 mr-2" alt=""> 3 min
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 md:px-16 max-w-7xl mx-auto">
+        <h2 class="text-3xl font-black text-center mb-16 tracking-tight">Meet The Host</h2>
+        <div class="bg-[#1F1135] p-10 md:p-14 rounded-[50px] flex flex-col md:flex-row items-center gap-12 border border-gray-800 shadow-2xl relative overflow-hidden">
+            <img src="./assets/host.png" class="w-52 h-52 md:w-64 md:h-64 rounded-full border-4 border-purple-600 shadow-2xl object-cover z-10" alt="Alex Kumar">
+            <div class="text-center md:text-left z-10">
+                <h3 class="text-3xl font-black mb-5">Alex Kumar</h3>
+                <p class="text-gray-300 leading-relaxed mb-8 max-w-xl text-sm md:text-base">
+                    Tech entrepreneur, productivity expert, and lifelong learner. Alex has been in the tech industry for over 10 years, sharing insights from industry leaders and practical advice for anyone looking to grow in tech.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-6 opacity-80">
+                    <img src="./assets/linkedin.png" class="w-7 h-7 cursor-pointer hover:scale-110 transition" alt="">
+                    <img src="./assets/x.png" class="w-7 h-7 cursor-pointer hover:scale-110 transition" alt="">
+                    <img src="./assets/instagram.png" class="w-7 h-7 cursor-pointer hover:scale-110 transition" alt="">
+                     <img src="./assets/youtube.png" class="w-7 h-7 cursor-pointer hover:scale-110 transition" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="relative py-24 text-center border-t border-gray-900 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-10">
+            <img src="./assets/footer-bg.png" class="w-full h-full object-cover object-bottom" alt="">
+        </div>
+        <div class="relative z-10 px-6">
+            <div class="text-4xl md:text-5xl font-black mb-10 tracking-tighter">
+                Tech<span class="gradient-text">Wave</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-x-10 gap-y-6 mb-12 text-gray-400 text-[10px] font-black uppercase tracking-[3px]">
+                <a href="#" class="flex items-center gap-2 hover:text-white transition"><img src="./assets/spotify.png" class="w-4" alt=""> Spotify</a>
+                <a href="#" class="flex items-center gap-2 hover:text-white transition"><img src="./assets/apple-podcast.png" class="w-4" alt=""> Apple Podcasts</a>
+                <a href="#" class="flex items-center gap-2 hover:text-white transition"><img src="./assets/youtube.png" class="w-4" alt=""> YouTube</a>
+                <a href="#" class="flex items-center gap-2 hover:text-white transition"><img src="./assets/twitter.png" class="w-4" alt=""> Twitter</a>
+            </div>
+            <p class="text-gray-600 text-[10px] font-bold uppercase tracking-widest mb-10">© 2026 TechWave Podcast. All rights reserved.</p>
+            <button class="bg-gray-800 border border-gray-700 text-gray-400 px-6 py-2 rounded-full text-[10px] font-black uppercase tracking-widest hover:bg-gray-700 hover:text-white transition">Search</button>
+        </div>
+    </footer>
+
+</body>
+</html>
